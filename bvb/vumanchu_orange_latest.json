@@ -1,8 +1,8 @@
 {
   "schema_version": "BVB_VUMANCHU_ORANGE_V2",
   "scanner_version": "2.0.0",
-  "generated_at_utc": "2026-12-02T20:52:17.256510+00:00",
-  "generated_at_europe_bucharest": "2026-12-02T22:52:17.256510+02:00",
+  "generated_at_utc": "2026-12-04T00:28:17.348183+00:00",
+  "generated_at_europe_bucharest": "2026-12-04T02:28:17.348183+02:00",
   "scope": "ALL_CURRENT_BETPLUS_CONSTITUENTS",
   "chapter_title": "BVB - BETPlus",
   "display_name": "VuManChu Orange Buy — BETPlus (rolling 1 calendar month)",
@@ -13,9 +13,9 @@
   "data_policy": "BVB_OFFICIAL_WAPI_UNADJUSTED_OHLC_AJUST_0",
   "bvb_session_policy": "LATEST_VERIFIED_BVB_SESSION_FULLY_CLOSED_AT_1800_EUROPE_BUCHAREST",
   "history_resolution_parameter": "rs=1D",
-  "expected_closed_bvb_session": "2026-12-02",
-  "latest_closed_bvb_session": "2026-12-02",
-  "rolling_1_calendar_month_start": "2026-11-02",
+  "expected_closed_bvb_session": "2026-12-03",
+  "latest_closed_bvb_session": "2026-12-03",
+  "rolling_1_calendar_month_start": "2026-11-03",
   "rolling_1_calendar_month_basis": "FIRST_DETECTION_DETECTION_BAR",
   "calendar": {
     "source": "https://bvb.ro/TradingAndStatistics/TradingSessionSchedule",
@@ -42,14 +42,14 @@
     "fallback_used": false,
     "count": 51,
     "validated": true,
-    "source_date": "2026-12-02",
-    "response_sha256": "8ec9cbe93767e390779319e71efab99fb7509f066102b78c04a65181031a573f",
-    "composition_identity_sha256": "a7e87f77ed71329b06b1624f4695c8cd503af94ced60b870fc6172dc85c4442d",
+    "source_date": "2026-12-03",
+    "response_sha256": "019173ed80eba3e61ccb910a1e3f8f4abbc4edbbbc67d132a8bd8445db8a7d52",
+    "composition_identity_sha256": "fa62f4afc2516f4d17b60d977ac8b5b31172d67aa28443374e0dd95a3f4c5358",
     "reviewed_membership_sha256": "2e2cf3b0adf513bdb2a455813042e32cd23dccf5786f3886c1d92dcf3dc7651e",
     "membership_reconciliation": "EXACT_REVIEWED_IDENTITIES",
-    "weight_total_pct": 99.99,
+    "weight_total_pct": 100.01,
     "membership_basis": "CURRENT_OFFICIAL_PROFILE_NOT_HISTORICAL_ASOF_MEMBERSHIP",
-    "retrieved_at_utc": "2026-12-02T20:52:17.256510+00:00",
+    "retrieved_at_utc": "2026-12-04T00:28:17.348183+00:00",
     "components": [
       "TLV",
       "SNP",
@@ -69,8 +69,8 @@
       "CFH",
       "AQ",
       "TTS",
-      "ARS",
       "EAI",
+      "ARS",
       "BVB",
       "ATB",
       "TRP",
@@ -90,9 +90,9 @@
       "OIL",
       "SAFE",
       "ELMA",
-      "NC",
-      "EFO",
       "TBM",
+      "EFO",
+      "NC",
       "BRK",
       "PTR",
       "BNET",
@@ -120,12 +120,12 @@
         "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-20"
       },
       {
-        "asset": "NC",
-        "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12"
-      },
-      {
         "asset": "EFO",
         "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-06,2026-11-11,2026-11-12"
+      },
+      {
+        "asset": "NC",
+        "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12"
       },
       {
         "asset": "ROC1",
@@ -144,7 +144,7 @@
     "stale": [
       {
         "asset": "PREB",
-        "error": "STALE_OR_WRONG_SESSION: latest=2026-11-26; expected=2026-12-02"
+        "error": "STALE_OR_WRONG_SESSION: latest=2026-11-26; expected=2026-12-03"
       }
     ],
     "missing_assets": [
@@ -156,17 +156,17 @@
       {
         "asset": "PREB",
         "status": "STALE",
-        "error": "STALE_OR_WRONG_SESSION: latest=2026-11-26; expected=2026-12-02"
-      },
-      {
-        "asset": "NC",
-        "status": "FAIL",
-        "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12"
+        "error": "STALE_OR_WRONG_SESSION: latest=2026-11-26; expected=2026-12-03"
       },
       {
         "asset": "EFO",
         "status": "FAIL",
         "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-06,2026-11-11,2026-11-12"
+      },
+      {
+        "asset": "NC",
+        "status": "FAIL",
+        "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12"
       },
       {
         "asset": "ROC1",
@@ -189,8 +189,8 @@
     "TLV": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -214,8 +214,8 @@
     "SNP": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -239,8 +239,8 @@
     "SNG": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -264,8 +264,8 @@
     "H2O": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -289,8 +289,8 @@
     "EL": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -314,8 +314,8 @@
     "BRD": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -339,8 +339,8 @@
     "TGN": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -364,8 +364,8 @@
     "DIGI": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -389,8 +389,8 @@
     "SNN": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -414,8 +414,8 @@
     "M": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -439,8 +439,8 @@
     "TEL": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -464,8 +464,8 @@
     "PE": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -489,8 +489,8 @@
     "RRC": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-18",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-19",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -514,8 +514,8 @@
     "FP": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -539,8 +539,8 @@
     "ONE": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-20",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-21",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -563,9 +563,9 @@
     },
     "CFH": {
       "status": "COMPUTED",
-      "bars": 251,
+      "bars": 252,
       "first_session": "2025-11-26",
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -573,7 +573,7 @@
         "status": "PASS",
         "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
         "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
-        "checked_bars": 251,
+        "checked_bars": 252,
         "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
         "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
         "errors": []
@@ -589,8 +589,8 @@
     "AQ": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -614,33 +614,8 @@
     "TTS": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
-      "freshness_match": true,
-      "required_bars": 40,
-      "raw_gold_event_count_loaded_history": 0,
-      "formula_validation": {
-        "status": "PASS",
-        "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
-        "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
-        "checked_bars": 500,
-        "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
-        "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
-        "errors": []
-      },
-      "source_parity_validation": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
-      "history_diagnostics": {
-        "basis": "PARSED_CLOSED_BARS_ONLY",
-        "latest_session_match": true,
-        "rolling_window_missing_sessions": [],
-        "gap_cause": "NO_PARSED_WINDOW_GAP"
-      }
-    },
-    "ARS": {
-      "status": "COMPUTED",
-      "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -663,9 +638,9 @@
     },
     "EAI": {
       "status": "COMPUTED",
-      "bars": 191,
+      "bars": 192,
       "first_session": "2026-03-03",
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -673,7 +648,32 @@
         "status": "PASS",
         "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
         "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
-        "checked_bars": 191,
+        "checked_bars": 192,
+        "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
+        "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
+        "errors": []
+      },
+      "source_parity_validation": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
+      "history_diagnostics": {
+        "basis": "PARSED_CLOSED_BARS_ONLY",
+        "latest_session_match": true,
+        "rolling_window_missing_sessions": [],
+        "gap_cause": "NO_PARSED_WINDOW_GAP"
+      }
+    },
+    "ARS": {
+      "status": "COMPUTED",
+      "bars": 500,
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
+      "freshness_match": true,
+      "required_bars": 40,
+      "raw_gold_event_count_loaded_history": 0,
+      "formula_validation": {
+        "status": "PASS",
+        "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
+        "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
+        "checked_bars": 500,
         "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
         "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
         "errors": []
@@ -689,8 +689,8 @@
     "BVB": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -714,8 +714,8 @@
     "ATB": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 3,
@@ -739,8 +739,8 @@
     "TRP": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 2,
@@ -764,8 +764,8 @@
     "SFG": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -789,11 +789,11 @@
     "AROBS": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
-      "raw_gold_event_count_loaded_history": 1,
+      "raw_gold_event_count_loaded_history": 0,
       "formula_validation": {
         "status": "PASS",
         "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
@@ -814,8 +814,8 @@
     "SOCP": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-10-25",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-10-28",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -839,8 +839,8 @@
     "COTE": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -864,8 +864,8 @@
     "ALR": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -889,8 +889,8 @@
     "WINE": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -914,8 +914,8 @@
     "IARV": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-20",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-21",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -939,8 +939,8 @@
     "IMP": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-05",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-06",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -963,9 +963,9 @@
     },
     "TRIP": {
       "status": "COMPUTED",
-      "bars": 116,
+      "bars": 117,
       "first_session": "2026-06-22",
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -973,7 +973,7 @@
         "status": "PASS",
         "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
         "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
-        "checked_bars": 116,
+        "checked_bars": 117,
         "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
         "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
         "errors": []
@@ -989,8 +989,8 @@
     "SMTL": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1015,7 +1015,7 @@
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-20",
       "bars": 500,
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": false,
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
@@ -1029,8 +1029,8 @@
     "PBK": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-18",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-19",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1053,7 +1053,7 @@
     },
     "PREB": {
       "status": "STALE",
-      "error": "STALE_OR_WRONG_SESSION: latest=2026-11-26; expected=2026-12-02",
+      "error": "STALE_OR_WRONG_SESSION: latest=2026-11-26; expected=2026-12-03",
       "bars": 500,
       "latest_session": "2026-11-26",
       "freshness_match": false,
@@ -1064,7 +1064,8 @@
           "2026-11-23",
           "2026-11-25",
           "2026-11-27",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "gap_cause": "UNVERIFIED"
       }
@@ -1072,8 +1073,8 @@
     "OIL": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1097,8 +1098,8 @@
     "SAFE": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -1122,8 +1123,8 @@
     "ELMA": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-10-10",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-10-11",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1144,26 +1145,36 @@
         "gap_cause": "NO_PARSED_WINDOW_GAP"
       }
     },
-    "NC": {
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12",
+    "TBM": {
+      "status": "COMPUTED",
       "bars": 500,
-      "latest_session": "2026-12-02",
-      "freshness_match": false,
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
+      "freshness_match": true,
+      "required_bars": 40,
+      "raw_gold_event_count_loaded_history": 0,
+      "formula_validation": {
+        "status": "PASS",
+        "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
+        "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
+        "checked_bars": 500,
+        "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
+        "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
+        "errors": []
+      },
+      "source_parity_validation": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
         "latest_session_match": true,
-        "rolling_window_missing_sessions": [
-          "2026-11-12"
-        ],
-        "gap_cause": "UNVERIFIED"
+        "rolling_window_missing_sessions": [],
+        "gap_cause": "NO_PARSED_WINDOW_GAP"
       }
     },
     "EFO": {
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-06,2026-11-11,2026-11-12",
       "bars": 500,
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": false,
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
@@ -1176,36 +1187,26 @@
         "gap_cause": "UNVERIFIED"
       }
     },
-    "TBM": {
-      "status": "COMPUTED",
+    "NC": {
+      "status": "FAIL",
+      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
-      "freshness_match": true,
-      "required_bars": 40,
-      "raw_gold_event_count_loaded_history": 0,
-      "formula_validation": {
-        "status": "PASS",
-        "version": "VMC_SOURCE_REPLAY_V2_CONDITIONAL_HISTORY",
-        "source_sha256": "3f57b118ea978f3b95402ca4849ba2b46c72ff061a64b7cd32b7bbe5d5df67fa",
-        "checked_bars": 500,
-        "scope": "EXECUTABLE_PINE_CONDITION_REPLAY_ON_IDENTICAL_INPUTS",
-        "tradingview_status": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
-        "errors": []
-      },
-      "source_parity_validation": "NOT_VERIFIED_AGAINST_TRADINGVIEW",
+      "latest_session": "2026-12-03",
+      "freshness_match": false,
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
         "latest_session_match": true,
-        "rolling_window_missing_sessions": [],
-        "gap_cause": "NO_PARSED_WINDOW_GAP"
+        "rolling_window_missing_sessions": [
+          "2026-11-12"
+        ],
+        "gap_cause": "UNVERIFIED"
       }
     },
     "BRK": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1229,8 +1230,8 @@
     "PTR": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-20",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-21",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1254,8 +1255,8 @@
     "BNET": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-22",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-25",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 1,
@@ -1279,8 +1280,8 @@
     "ROCE": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-12",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-13",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1304,8 +1305,8 @@
     "SNO": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-09-23",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-09-24",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1330,7 +1331,7 @@
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-05",
       "bars": 500,
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": false,
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
@@ -1345,7 +1346,7 @@
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-27",
       "bars": 500,
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": false,
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
@@ -1360,7 +1361,7 @@
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-19",
       "bars": 500,
-      "latest_session": "2026-12-02",
+      "latest_session": "2026-12-03",
       "freshness_match": false,
       "history_diagnostics": {
         "basis": "PARSED_CLOSED_BARS_ONLY",
@@ -1374,8 +1375,8 @@
     "RMAH": {
       "status": "COMPUTED",
       "bars": 500,
-      "first_session": "2024-11-20",
-      "latest_session": "2026-12-02",
+      "first_session": "2024-11-21",
+      "latest_session": "2026-12-03",
       "freshness_match": true,
       "required_bars": 40,
       "raw_gold_event_count_loaded_history": 0,
@@ -1402,8 +1403,8 @@
     "role": "BENCHMARK_NOT_COMPANY",
     "status": "COMPUTED",
     "bars": 500,
-    "first_session": "2024-11-28",
-    "latest_session": "2026-12-02",
+    "first_session": "2024-11-29",
+    "latest_session": "2026-12-03",
     "freshness_match": true,
     "required_bars": 40,
     "raw_gold_event_count_loaded_history": 0,
