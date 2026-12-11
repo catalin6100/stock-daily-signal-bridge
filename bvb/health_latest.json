@@ -1,11 +1,11 @@
 {
   "schema_version": "BVB_OPERATIONAL_HEALTH_V1",
   "scanner_version": "2.0.0",
-  "checked_at_utc": "2026-12-10T13:49:48.624939+00:00",
-  "run_id": "48560213634",
+  "checked_at_utc": "2026-12-11T00:33:04.413380+00:00",
+  "run_id": "48682141526",
   "run_attempt": "1",
-  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/48560213634",
-  "producer_commit": "c37cb32a061f32fb05283524cec4b0538464393c",
+  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/48682141526",
+  "producer_commit": "59d1616e6d0336b042cc2b4c8a5dfb5b90633657",
   "status": "PARTIAL",
   "coverage_status": "PARTIAL",
   "missing_assets": [
@@ -16,13 +16,13 @@
     },
     {
       "asset": "PREB",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-23,2026-11-25,2026-11-27,2026-12-02,2026-12-03"
+      "status": "STALE",
+      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-09; expected=2026-12-10"
     },
     {
       "asset": "NC",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-12,2026-12-04,2026-12-07"
+      "status": "STALE",
+      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-09; expected=2026-12-10"
     },
     {
       "asset": "EFO",
@@ -42,8 +42,8 @@
   ],
   "benchmark_status": "COMPUTED",
   "signal_publishable": true,
-  "signal_sha256": "3e096d6afee10e84a43b77c1bca4aed5e5be9e350400b7eab21dea72cb8b8b2a",
-  "expected_closed_bvb_session": "2026-12-09",
+  "signal_sha256": "b459c4d19f9c00e283b3840a82cf5b2a7c3f589f28bf71ec12f0ea5e8e3207bd",
+  "expected_closed_bvb_session": "2026-12-10",
   "errors": [],
   "automatic_repairs": [],
   "diagnostics_storage": "ACTIONS_LOG_AND_STEP_SUMMARY_PLUS_COMPACT_BRIDGE_HEALTH_RECEIPT",
