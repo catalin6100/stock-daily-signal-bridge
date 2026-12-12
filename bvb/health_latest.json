@@ -1,10 +1,10 @@
 {
   "schema_version": "BVB_OPERATIONAL_HEALTH_V1",
   "scanner_version": "2.0.0",
-  "checked_at_utc": "2026-12-12T00:34:47.108633+00:00",
-  "run_id": "48906684871",
+  "checked_at_utc": "2026-12-12T14:13:05.890563+00:00",
+  "run_id": "48984036307",
   "run_attempt": "1",
-  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/48906684871",
+  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/48984036307",
   "producer_commit": "3bb00066ca4656d1c9da0e73ad815416f102086d",
   "status": "FAIL",
   "coverage_status": null,
