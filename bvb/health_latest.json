@@ -1,50 +1,22 @@
 {
   "schema_version": "BVB_OPERATIONAL_HEALTH_V1",
   "scanner_version": "2.0.0",
-  "checked_at_utc": "2026-12-11T14:21:51.205788+00:00",
-  "run_id": "48801162193",
+  "checked_at_utc": "2026-12-12T00:34:47.108633+00:00",
+  "run_id": "48906684871",
   "run_attempt": "1",
-  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/48801162193",
-  "producer_commit": "59d1616e6d0336b042cc2b4c8a5dfb5b90633657",
-  "status": "PARTIAL",
-  "coverage_status": "PARTIAL",
-  "missing_assets": [
-    {
-      "asset": "CMP",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-20"
-    },
-    {
-      "asset": "PREB",
-      "status": "STALE",
-      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-09; expected=2026-12-10"
-    },
-    {
-      "asset": "NC",
-      "status": "STALE",
-      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-09; expected=2026-12-10"
-    },
-    {
-      "asset": "EFO",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-11,2026-11-12"
-    },
-    {
-      "asset": "ALU",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-27"
-    },
-    {
-      "asset": "TBK",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-19"
-    }
+  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/48906684871",
+  "producer_commit": "3bb00066ca4656d1c9da0e73ad815416f102086d",
+  "status": "FAIL",
+  "coverage_status": null,
+  "missing_assets": [],
+  "benchmark_status": null,
+  "signal_publishable": false,
+  "signal_sha256": null,
+  "expected_closed_bvb_session": "2026-12-11",
+  "errors": [
+    "SIGNAL_ARTIFACT_UNAVAILABLE: FileNotFoundError",
+    "bvb_fatal_error.json: ValueError: BETPLUS_COMPOSITION_UNVERIFIED: full composition table missing or ambiguous"
   ],
-  "benchmark_status": "COMPUTED",
-  "signal_publishable": true,
-  "signal_sha256": "4ee0d56e8857a3c1e71ee5eaa60b6e44e4929280e354383b7862c252e7c3c6a1",
-  "expected_closed_bvb_session": "2026-12-10",
-  "errors": [],
   "automatic_repairs": [],
   "diagnostics_storage": "ACTIONS_LOG_AND_STEP_SUMMARY_PLUS_COMPACT_BRIDGE_HEALTH_RECEIPT",
   "artifact_upload_required": false
