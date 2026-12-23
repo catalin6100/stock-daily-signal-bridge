@@ -1,11 +1,11 @@
 {
   "schema_version": "BVB_OPERATIONAL_HEALTH_V1",
   "scanner_version": "2.0.0",
-  "checked_at_utc": "2026-12-22T06:03:33.147042+00:00",
-  "run_id": "50986259145",
+  "checked_at_utc": "2026-12-23T00:35:08.784035+00:00",
+  "run_id": "51209125271",
   "run_attempt": "1",
-  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/50986259145",
-  "producer_commit": "060b2496048994ae74e239336a745cf96071d49c",
+  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/51209125271",
+  "producer_commit": "3e65ef95957f8ab07e8231edfa932158dcba8281",
   "status": "PARTIAL",
   "coverage_status": "PARTIAL",
   "missing_assets": [
@@ -25,6 +25,11 @@
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-12-04,2026-12-07,2026-12-10"
     },
     {
+      "asset": "EFO",
+      "status": "STALE",
+      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-21; expected=2026-12-22"
+    },
+    {
       "asset": "ALU",
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-27"
@@ -37,8 +42,8 @@
   ],
   "benchmark_status": "COMPUTED",
   "signal_publishable": true,
-  "signal_sha256": "9791b9746e748d5ebf9740fdb23aa24a1cc835608738d5f880b1cf04a725c1d7",
-  "expected_closed_bvb_session": "2026-12-21",
+  "signal_sha256": "01ba7b754de9069f72844db6488459a63754fa0313d05a19ff9a13ab2b93f52c",
+  "expected_closed_bvb_session": "2026-12-22",
   "errors": [],
   "automatic_repairs": [],
   "diagnostics_storage": "ACTIONS_LOG_AND_STEP_SUMMARY_PLUS_COMPACT_BRIDGE_HEALTH_RECEIPT",
