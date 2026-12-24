@@ -1,11 +1,11 @@
 {
   "schema_version": "BVB_OPERATIONAL_HEALTH_V1",
   "scanner_version": "2.0.0",
-  "checked_at_utc": "2026-12-23T05:27:11.101203+00:00",
-  "run_id": "51255997313",
+  "checked_at_utc": "2026-12-24T00:35:56.737788+00:00",
+  "run_id": "51474009476",
   "run_attempt": "1",
-  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/51255997313",
-  "producer_commit": "3e65ef95957f8ab07e8231edfa932158dcba8281",
+  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/51474009476",
+  "producer_commit": "c17e74f6af15c3cf19cf883625a8cf18d7bd8361",
   "status": "PARTIAL",
   "coverage_status": "PARTIAL",
   "missing_assets": [
@@ -16,8 +16,13 @@
     },
     {
       "asset": "PREB",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-23,2026-11-25,2026-11-27,2026-12-02,2026-12-03,2026-12-10,2026-12-11"
+      "status": "STALE",
+      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-22; expected=2026-12-23"
+    },
+    {
+      "asset": "ELMA",
+      "status": "STALE",
+      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-22; expected=2026-12-23"
     },
     {
       "asset": "NC",
@@ -26,8 +31,8 @@
     },
     {
       "asset": "EFO",
-      "status": "STALE",
-      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-21; expected=2026-12-22"
+      "status": "FAIL",
+      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-12-22"
     },
     {
       "asset": "ALU",
@@ -42,8 +47,8 @@
   ],
   "benchmark_status": "COMPUTED",
   "signal_publishable": true,
-  "signal_sha256": "d09f287d0bfed893aff70902c1e91fdbb4728d5a26d69a5858616cb871fcb25e",
-  "expected_closed_bvb_session": "2026-12-22",
+  "signal_sha256": "a849d9e8cae86f1a890ae34b660a4bff147b2b182c76c8edc9d0b9ae543b539b",
+  "expected_closed_bvb_session": "2026-12-23",
   "errors": [],
   "automatic_repairs": [],
   "diagnostics_storage": "ACTIONS_LOG_AND_STEP_SUMMARY_PLUS_COMPACT_BRIDGE_HEALTH_RECEIPT",
