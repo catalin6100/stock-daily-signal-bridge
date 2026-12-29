@@ -1,11 +1,11 @@
 {
   "schema_version": "BVB_OPERATIONAL_HEALTH_V1",
   "scanner_version": "2.0.0",
-  "checked_at_utc": "2026-12-26T05:14:16.869033+00:00",
-  "run_id": "51901328985",
+  "checked_at_utc": "2026-12-29T00:23:41.015706+00:00",
+  "run_id": "52416104732",
   "run_attempt": "1",
-  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/51901328985",
-  "producer_commit": "c3c6e3e867aa303eb499b2ea14eee17134030c80",
+  "run_url": "https://github.com/catalin6100/stock-daily-signal-engine/actions/runs/52416104732",
+  "producer_commit": "04c31dab1dc50ae2e08b0e584d72ac15be481269",
   "status": "PARTIAL",
   "coverage_status": "PARTIAL",
   "missing_assets": [
@@ -16,13 +16,13 @@
     },
     {
       "asset": "PREB",
-      "status": "STALE",
-      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-22; expected=2026-12-23"
+      "status": "FAIL",
+      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-12-02,2026-12-03,2026-12-10,2026-12-11,2026-12-23"
     },
     {
       "asset": "ELMA",
-      "status": "STALE",
-      "error": "STALE_OR_WRONG_SESSION: latest=2026-12-22; expected=2026-12-23"
+      "status": "FAIL",
+      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-12-23"
     },
     {
       "asset": "NC",
@@ -35,11 +35,6 @@
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-12-22"
     },
     {
-      "asset": "ALU",
-      "status": "FAIL",
-      "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-11-27"
-    },
-    {
       "asset": "TBK",
       "status": "FAIL",
       "error": "ROLLING_WINDOW_MISSING_SESSIONS_OR_SUSPENSION: 2026-12-11"
@@ -47,8 +42,8 @@
   ],
   "benchmark_status": "COMPUTED",
   "signal_publishable": true,
-  "signal_sha256": "e676747df0924cfb1447afb027fd5e51053d042a40d2309227fa8deacf143fa3",
-  "expected_closed_bvb_session": "2026-12-23",
+  "signal_sha256": "b274128f77c035bc8dffb6e21c4ca66425bfe8affa11eae1eb78206aa30bbd84",
+  "expected_closed_bvb_session": "2026-12-28",
   "errors": [],
   "automatic_repairs": [],
   "diagnostics_storage": "ACTIONS_LOG_AND_STEP_SUMMARY_PLUS_COMPACT_BRIDGE_HEALTH_RECEIPT",
